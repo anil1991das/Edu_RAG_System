@@ -1,0 +1,19 @@
+{
+  "pack_id": "cbse_class10_mathematics_subject_bundle",
+  "version": "1.0.0",
+  "board": "cbse",
+  "class_level": "10",
+  "subject": "mathematics",
+  "exported_at": "2026-07-22T16:28:21.803794",
+  "zip_file": "cbse_class10_mathematics_subject_bundle_mobile.zip",
+  "size_bytes": 8386190,
+  "checksum_sha256": "dd85487ef2337ae1f0510d7ef20ed784436137550d841a94a929dcf334b4901f",
+  "included_files": [
+    "manifest.json",
+    "docstore.json",
+    "chunks.json",
+    "pack.sqlite"
+  ],
+  "guides_included": true,
+  "sqlite_available": true
+}

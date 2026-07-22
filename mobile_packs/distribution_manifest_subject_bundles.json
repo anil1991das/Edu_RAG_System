@@ -1,0 +1,293 @@
+{
+  "generated_at": "2026-07-22T16:29:05.957788",
+  "filters": {
+    "board": "cbse",
+    "class_level": null,
+    "subject": null
+  },
+  "download_base_url": null,
+  "artifact_path_prefix": "mobile_packs",
+  "packages": [
+    {
+      "pack_id": "cbse_class10_english_subject_bundle",
+      "name": "CBSE Class 10 English - Subject Bundle",
+      "board": "cbse",
+      "class_level": "10",
+      "subject": "english",
+      "latest_version": "1.0.0",
+      "chunk_count": 1616,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "registered_at": "2026-07-22T16:28:19.414623",
+          "updated_at": "2026-07-22T16:28:16.261331",
+          "download": {
+            "zip_file": "cbse_class10_english_subject_bundle_mobile.zip",
+            "metadata_file": "cbse_class10_english_subject_bundle_mobile.metadata.json",
+            "size_bytes": 14688740,
+            "checksum_sha256": "87e47cce74432ac19682a64f596849d2eb6bec3cf5c9d1665c269aec565f5191",
+            "exported_at": "2026-07-22T16:28:19.319516",
+            "guides_included": true,
+            "zip_path": "mobile_packs/cbse_class10_english_subject_bundle_mobile.zip",
+            "metadata_path": "mobile_packs/cbse_class10_english_subject_bundle_mobile.metadata.json",
+            "zip_url": null,
+            "metadata_url": null
+          }
+        }
+      ]
+    },
+    {
+      "pack_id": "cbse_class10_mathematics_subject_bundle",
+      "name": "CBSE Class 10 Mathematics - Subject Bundle",
+      "board": "cbse",
+      "class_level": "10",
+      "subject": "mathematics",
+      "latest_version": "1.0.0",
+      "chunk_count": 1003,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "registered_at": "2026-07-22T16:28:21.872850",
+          "updated_at": "2026-07-22T16:28:20.080799",
+          "download": {
+            "zip_file": "cbse_class10_mathematics_subject_bundle_mobile.zip",
+            "metadata_file": "cbse_class10_mathematics_subject_bundle_mobile.metadata.json",
+            "size_bytes": 8386190,
+            "checksum_sha256": "dd85487ef2337ae1f0510d7ef20ed784436137550d841a94a929dcf334b4901f",
+            "exported_at": "2026-07-22T16:28:21.803794",
+            "guides_included": true,
+            "zip_path": "mobile_packs/cbse_class10_mathematics_subject_bundle_mobile.zip",
+            "metadata_path": "mobile_packs/cbse_class10_mathematics_subject_bundle_mobile.metadata.json",
+            "zip_url": null,
+            "metadata_url": null
+          }
+        }
+      ]
+    },
+    {
+      "pack_id": "cbse_class10_science_subject_bundle",
+      "name": "CBSE Class 10 Science - Subject Bundle",
+      "board": "cbse",
+      "class_level": "10",
+      "subject": "science",
+      "latest_version": "1.0.0",
+      "chunk_count": 1268,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "registered_at": "2026-07-22T16:28:25.038995",
+          "updated_at": "2026-07-22T16:28:22.763129",
+          "download": {
+            "zip_file": "cbse_class10_science_subject_bundle_mobile.zip",
+            "metadata_file": "cbse_class10_science_subject_bundle_mobile.metadata.json",
+            "size_bytes": 10609403,
+            "checksum_sha256": "295b5c9fc62d66c1b6acf2e3a43858111a09839fbedb3159d523fa1fb7f94174",
+            "exported_at": "2026-07-22T16:28:24.968473",
+            "guides_included": true,
+            "zip_path": "mobile_packs/cbse_class10_science_subject_bundle_mobile.zip",
+            "metadata_path": "mobile_packs/cbse_class10_science_subject_bundle_mobile.metadata.json",
+            "zip_url": null,
+            "metadata_url": null
+          }
+        }
+      ]
+    },
+    {
+      "pack_id": "cbse_class10_social_science_subject_bundle",
+      "name": "CBSE Class 10 Social Science - Subject Bundle",
+      "board": "cbse",
+      "class_level": "10",
+      "subject": "social science",
+      "latest_version": "1.0.0",
+      "chunk_count": 2264,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "registered_at": "2026-07-22T16:28:31.573291",
+          "updated_at": "2026-07-22T16:28:26.555353",
+          "download": {
+            "zip_file": "cbse_class10_social_science_subject_bundle_mobile.zip",
+            "metadata_file": "cbse_class10_social_science_subject_bundle_mobile.metadata.json",
+            "size_bytes": 19112076,
+            "checksum_sha256": "e62551dfc7978857cd50b2000e23a2a2a428eec3fbdec960d21c3e9ab6c25913",
+            "exported_at": "2026-07-22T16:28:31.493008",
+            "guides_included": true,
+            "zip_path": "mobile_packs/cbse_class10_social_science_subject_bundle_mobile.zip",
+            "metadata_path": "mobile_packs/cbse_class10_social_science_subject_bundle_mobile.metadata.json",
+            "zip_url": null,
+            "metadata_url": null
+          }
+        }
+      ]
+    },
+    {
+      "pack_id": "cbse_class11_chemistry_subject_bundle",
+      "name": "CBSE Class 11 Chemistry - Subject Bundle",
+      "board": "cbse",
+      "class_level": "11",
+      "subject": "chemistry",
+      "latest_version": "1.0.0",
+      "chunk_count": 2275,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "registered_at": "2026-07-22T16:28:38.204109",
+          "updated_at": "2026-07-22T16:28:33.929914",
+          "download": {
+            "zip_file": "cbse_class11_chemistry_subject_bundle_mobile.zip",
+            "metadata_file": "cbse_class11_chemistry_subject_bundle_mobile.metadata.json",
+            "size_bytes": 19486233,
+            "checksum_sha256": "0eba714b473691689ab173afeb8863cb3a6a0063346fe6f93829706d30bc324f",
+            "exported_at": "2026-07-22T16:28:38.138971",
+            "guides_included": true,
+            "zip_path": "mobile_packs/cbse_class11_chemistry_subject_bundle_mobile.zip",
+            "metadata_path": "mobile_packs/cbse_class11_chemistry_subject_bundle_mobile.metadata.json",
+            "zip_url": null,
+            "metadata_url": null
+          }
+        }
+      ]
+    },
+    {
+      "pack_id": "cbse_class11_mathematics_subject_bundle",
+      "name": "CBSE Class 11 Mathematics - Subject Bundle",
+      "board": "cbse",
+      "class_level": "11",
+      "subject": "mathematics",
+      "latest_version": "1.0.0",
+      "chunk_count": 1325,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "registered_at": "2026-07-22T16:28:41.746975",
+          "updated_at": "2026-07-22T16:28:39.147020",
+          "download": {
+            "zip_file": "cbse_class11_mathematics_subject_bundle_mobile.zip",
+            "metadata_file": "cbse_class11_mathematics_subject_bundle_mobile.metadata.json",
+            "size_bytes": 11316824,
+            "checksum_sha256": "6f2d3c70c1fca4bfd8582c5f6d7b5d7a1324f21629b3fc05ef0204574f175173",
+            "exported_at": "2026-07-22T16:28:41.679347",
+            "guides_included": true,
+            "zip_path": "mobile_packs/cbse_class11_mathematics_subject_bundle_mobile.zip",
+            "metadata_path": "mobile_packs/cbse_class11_mathematics_subject_bundle_mobile.metadata.json",
+            "zip_url": null,
+            "metadata_url": null
+          }
+        }
+      ]
+    },
+    {
+      "pack_id": "cbse_class11_physics_subject_bundle",
+      "name": "CBSE Class 11 Physics - Subject Bundle",
+      "board": "cbse",
+      "class_level": "11",
+      "subject": "physics",
+      "latest_version": "1.0.0",
+      "chunk_count": 2290,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "registered_at": "2026-07-22T16:28:50.201253",
+          "updated_at": "2026-07-22T16:28:43.312200",
+          "download": {
+            "zip_file": "cbse_class11_physics_subject_bundle_mobile.zip",
+            "metadata_file": "cbse_class11_physics_subject_bundle_mobile.metadata.json",
+            "size_bytes": 19184597,
+            "checksum_sha256": "eaf8f7b8e99dee8bbd211b5b65b5cf3f51d0ba69d19f6d873cc2b20675d92591",
+            "exported_at": "2026-07-22T16:28:50.120752",
+            "guides_included": true,
+            "zip_path": "mobile_packs/cbse_class11_physics_subject_bundle_mobile.zip",
+            "metadata_path": "mobile_packs/cbse_class11_physics_subject_bundle_mobile.metadata.json",
+            "zip_url": null,
+            "metadata_url": null
+          }
+        }
+      ]
+    },
+    {
+      "pack_id": "cbse_class12_chemistry_subject_bundle",
+      "name": "CBSE Class 12 Chemistry - Subject Bundle",
+      "board": "cbse",
+      "class_level": "12",
+      "subject": "chemistry",
+      "latest_version": "1.0.0",
+      "chunk_count": 1687,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "registered_at": "2026-07-22T16:28:55.505045",
+          "updated_at": "2026-07-22T16:28:52.099510",
+          "download": {
+            "zip_file": "cbse_class12_chemistry_subject_bundle_mobile.zip",
+            "metadata_file": "cbse_class12_chemistry_subject_bundle_mobile.metadata.json",
+            "size_bytes": 14099421,
+            "checksum_sha256": "58a0ce8952be1a4c4621e7c68ed69fc135370dc37fae7aa3bbb6c090577e0ac8",
+            "exported_at": "2026-07-22T16:28:55.347731",
+            "guides_included": true,
+            "zip_path": "mobile_packs/cbse_class12_chemistry_subject_bundle_mobile.zip",
+            "metadata_path": "mobile_packs/cbse_class12_chemistry_subject_bundle_mobile.metadata.json",
+            "zip_url": null,
+            "metadata_url": null
+          }
+        }
+      ]
+    },
+    {
+      "pack_id": "cbse_class12_mathematics_subject_bundle",
+      "name": "CBSE Class 12 Mathematics - Subject Bundle",
+      "board": "cbse",
+      "class_level": "12",
+      "subject": "mathematics",
+      "latest_version": "1.0.0",
+      "chunk_count": 1590,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "registered_at": "2026-07-22T16:28:59.772731",
+          "updated_at": "2026-07-22T16:28:56.644168",
+          "download": {
+            "zip_file": "cbse_class12_mathematics_subject_bundle_mobile.zip",
+            "metadata_file": "cbse_class12_mathematics_subject_bundle_mobile.metadata.json",
+            "size_bytes": 13236464,
+            "checksum_sha256": "7b8d16e0cb08990da19967f62604a38510dee17d19a5bdbdd73c3ed2767d7bca",
+            "exported_at": "2026-07-22T16:28:59.665458",
+            "guides_included": true,
+            "zip_path": "mobile_packs/cbse_class12_mathematics_subject_bundle_mobile.zip",
+            "metadata_path": "mobile_packs/cbse_class12_mathematics_subject_bundle_mobile.metadata.json",
+            "zip_url": null,
+            "metadata_url": null
+          }
+        }
+      ]
+    },
+    {
+      "pack_id": "cbse_class12_physics_subject_bundle",
+      "name": "CBSE Class 12 Physics - Subject Bundle",
+      "board": "cbse",
+      "class_level": "12",
+      "subject": "physics",
+      "latest_version": "1.0.0",
+      "chunk_count": 2067,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "registered_at": "2026-07-22T16:29:05.147746",
+          "updated_at": "2026-07-22T16:29:01.264577",
+          "download": {
+            "zip_file": "cbse_class12_physics_subject_bundle_mobile.zip",
+            "metadata_file": "cbse_class12_physics_subject_bundle_mobile.metadata.json",
+            "size_bytes": 17874521,
+            "checksum_sha256": "0ab941437c3ac176c16929bdeb0263c7ead158f969566354ba4ff14a0371f79a",
+            "exported_at": "2026-07-22T16:29:05.048857",
+            "guides_included": true,
+            "zip_path": "mobile_packs/cbse_class12_physics_subject_bundle_mobile.zip",
+            "metadata_path": "mobile_packs/cbse_class12_physics_subject_bundle_mobile.metadata.json",
+            "zip_url": null,
+            "metadata_url": null
+          }
+        }
+      ]
+    }
+  ],
+  "package_count": 10
+}

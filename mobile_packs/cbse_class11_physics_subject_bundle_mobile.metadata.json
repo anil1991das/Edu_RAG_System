@@ -1,0 +1,19 @@
+{
+  "pack_id": "cbse_class11_physics_subject_bundle",
+  "version": "1.0.0",
+  "board": "cbse",
+  "class_level": "11",
+  "subject": "physics",
+  "exported_at": "2026-07-22T16:28:50.120752",
+  "zip_file": "cbse_class11_physics_subject_bundle_mobile.zip",
+  "size_bytes": 19184597,
+  "checksum_sha256": "eaf8f7b8e99dee8bbd211b5b65b5cf3f51d0ba69d19f6d873cc2b20675d92591",
+  "included_files": [
+    "manifest.json",
+    "docstore.json",
+    "chunks.json",
+    "pack.sqlite"
+  ],
+  "guides_included": true,
+  "sqlite_available": true
+}

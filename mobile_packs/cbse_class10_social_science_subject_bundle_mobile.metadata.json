@@ -1,0 +1,19 @@
+{
+  "pack_id": "cbse_class10_social_science_subject_bundle",
+  "version": "1.0.0",
+  "board": "cbse",
+  "class_level": "10",
+  "subject": "social science",
+  "exported_at": "2026-07-22T16:28:31.493008",
+  "zip_file": "cbse_class10_social_science_subject_bundle_mobile.zip",
+  "size_bytes": 19112076,
+  "checksum_sha256": "e62551dfc7978857cd50b2000e23a2a2a428eec3fbdec960d21c3e9ab6c25913",
+  "included_files": [
+    "manifest.json",
+    "docstore.json",
+    "chunks.json",
+    "pack.sqlite"
+  ],
+  "guides_included": true,
+  "sqlite_available": true
+}

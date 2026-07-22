@@ -1,0 +1,19 @@
+{
+  "pack_id": "cbse_class11_mathematics_subject_bundle",
+  "version": "1.0.0",
+  "board": "cbse",
+  "class_level": "11",
+  "subject": "mathematics",
+  "exported_at": "2026-07-22T16:28:41.679347",
+  "zip_file": "cbse_class11_mathematics_subject_bundle_mobile.zip",
+  "size_bytes": 11316824,
+  "checksum_sha256": "6f2d3c70c1fca4bfd8582c5f6d7b5d7a1324f21629b3fc05ef0204574f175173",
+  "included_files": [
+    "manifest.json",
+    "docstore.json",
+    "chunks.json",
+    "pack.sqlite"
+  ],
+  "guides_included": true,
+  "sqlite_available": true
+}

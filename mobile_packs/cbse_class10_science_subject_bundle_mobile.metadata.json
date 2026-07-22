@@ -1,0 +1,19 @@
+{
+  "pack_id": "cbse_class10_science_subject_bundle",
+  "version": "1.0.0",
+  "board": "cbse",
+  "class_level": "10",
+  "subject": "science",
+  "exported_at": "2026-07-22T16:28:24.968473",
+  "zip_file": "cbse_class10_science_subject_bundle_mobile.zip",
+  "size_bytes": 10609403,
+  "checksum_sha256": "295b5c9fc62d66c1b6acf2e3a43858111a09839fbedb3159d523fa1fb7f94174",
+  "included_files": [
+    "manifest.json",
+    "docstore.json",
+    "chunks.json",
+    "pack.sqlite"
+  ],
+  "guides_included": true,
+  "sqlite_available": true
+}

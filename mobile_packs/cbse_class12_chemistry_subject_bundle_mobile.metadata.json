@@ -1,0 +1,19 @@
+{
+  "pack_id": "cbse_class12_chemistry_subject_bundle",
+  "version": "1.0.0",
+  "board": "cbse",
+  "class_level": "12",
+  "subject": "chemistry",
+  "exported_at": "2026-07-22T16:28:55.347731",
+  "zip_file": "cbse_class12_chemistry_subject_bundle_mobile.zip",
+  "size_bytes": 14099421,
+  "checksum_sha256": "58a0ce8952be1a4c4621e7c68ed69fc135370dc37fae7aa3bbb6c090577e0ac8",
+  "included_files": [
+    "manifest.json",
+    "docstore.json",
+    "chunks.json",
+    "pack.sqlite"
+  ],
+  "guides_included": true,
+  "sqlite_available": true
+}
