@@ -4,10 +4,10 @@
   "board": "cbse",
   "class_level": "12",
   "subject": "physics",
-  "exported_at": "2026-07-22T16:29:05.048857",
+  "exported_at": "2026-07-22T19:15:22.841489",
   "zip_file": "cbse_class12_physics_subject_bundle_mobile.zip",
-  "size_bytes": 17874521,
-  "checksum_sha256": "0ab941437c3ac176c16929bdeb0263c7ead158f969566354ba4ff14a0371f79a",
+  "size_bytes": 17927719,
+  "checksum_sha256": "128e2e542f472abe6acdddff934230c5331d55220407e008fe0254f05579d8c4",
   "included_files": [
     "manifest.json",
     "docstore.json",

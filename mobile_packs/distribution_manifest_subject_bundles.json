@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-07-22T17:45:24.925514",
+  "generated_at": "2026-07-22T19:15:32.663678",
   "filters": {
     "board": "cbse",
     "class_level": null,
@@ -19,14 +19,14 @@
       "versions": [
         {
           "version": "1.0.0",
-          "registered_at": "2026-07-22T16:28:19.414623",
-          "updated_at": "2026-07-22T16:28:16.261331",
+          "registered_at": "2026-07-22T19:15:12.808390",
+          "updated_at": "2026-07-22T19:15:09.439474",
           "download": {
             "zip_file": "cbse_class10_english_subject_bundle_mobile.zip",
             "metadata_file": "cbse_class10_english_subject_bundle_mobile.metadata.json",
-            "size_bytes": 14688740,
-            "checksum_sha256": "87e47cce74432ac19682a64f596849d2eb6bec3cf5c9d1665c269aec565f5191",
-            "exported_at": "2026-07-22T16:28:19.319516",
+            "size_bytes": 14792786,
+            "checksum_sha256": "d96bdd743f02ce33fe245d935743a60008b10a79636ca56f5f4cccfa6de44f37",
+            "exported_at": "2026-07-22T19:15:12.658584",
             "guides_included": true,
             "zip_path": "mobile_packs/cbse_class10_english_subject_bundle_mobile.zip",
             "metadata_path": "mobile_packs/cbse_class10_english_subject_bundle_mobile.metadata.json",
@@ -75,14 +75,14 @@
       "versions": [
         {
           "version": "1.0.0",
-          "registered_at": "2026-07-22T16:28:25.038995",
-          "updated_at": "2026-07-22T16:28:22.763129",
+          "registered_at": "2026-07-22T19:15:26.549090",
+          "updated_at": "2026-07-22T19:15:23.923679",
           "download": {
             "zip_file": "cbse_class10_science_subject_bundle_mobile.zip",
             "metadata_file": "cbse_class10_science_subject_bundle_mobile.metadata.json",
-            "size_bytes": 10609403,
-            "checksum_sha256": "295b5c9fc62d66c1b6acf2e3a43858111a09839fbedb3159d523fa1fb7f94174",
-            "exported_at": "2026-07-22T16:28:24.968473",
+            "size_bytes": 10626569,
+            "checksum_sha256": "368d744a20ba4b60c62a27e3dbe5fc4f8b03e66bd559e3802d629fb156100e1e",
+            "exported_at": "2026-07-22T19:15:26.476267",
             "guides_included": true,
             "zip_path": "mobile_packs/cbse_class10_science_subject_bundle_mobile.zip",
             "metadata_path": "mobile_packs/cbse_class10_science_subject_bundle_mobile.metadata.json",
@@ -103,14 +103,14 @@
       "versions": [
         {
           "version": "1.0.0",
-          "registered_at": "2026-07-22T16:28:31.573291",
-          "updated_at": "2026-07-22T16:28:26.555353",
+          "registered_at": "2026-07-22T19:15:32.615426",
+          "updated_at": "2026-07-22T19:15:28.305114",
           "download": {
             "zip_file": "cbse_class10_social_science_subject_bundle_mobile.zip",
             "metadata_file": "cbse_class10_social_science_subject_bundle_mobile.metadata.json",
-            "size_bytes": 19112076,
-            "checksum_sha256": "e62551dfc7978857cd50b2000e23a2a2a428eec3fbdec960d21c3e9ab6c25913",
-            "exported_at": "2026-07-22T16:28:31.493008",
+            "size_bytes": 19149278,
+            "checksum_sha256": "240c899b33dd503c71e853536e0c9b9452addc3d3f583f6f4296425a1029fc9d",
+            "exported_at": "2026-07-22T19:15:32.529462",
             "guides_included": true,
             "zip_path": "mobile_packs/cbse_class10_social_science_subject_bundle_mobile.zip",
             "metadata_path": "mobile_packs/cbse_class10_social_science_subject_bundle_mobile.metadata.json",
@@ -215,14 +215,14 @@
       "versions": [
         {
           "version": "1.0.0",
-          "registered_at": "2026-07-22T16:28:55.505045",
-          "updated_at": "2026-07-22T16:28:52.099510",
+          "registered_at": "2026-07-22T19:15:08.232396",
+          "updated_at": "2026-07-22T19:15:04.910609",
           "download": {
             "zip_file": "cbse_class12_chemistry_subject_bundle_mobile.zip",
             "metadata_file": "cbse_class12_chemistry_subject_bundle_mobile.metadata.json",
-            "size_bytes": 14099421,
-            "checksum_sha256": "58a0ce8952be1a4c4621e7c68ed69fc135370dc37fae7aa3bbb6c090577e0ac8",
-            "exported_at": "2026-07-22T16:28:55.347731",
+            "size_bytes": 14125748,
+            "checksum_sha256": "8aa2753351a0df6bd4f00a328d4361ab75e08f88c102a72396df8a88a5604e88",
+            "exported_at": "2026-07-22T19:15:08.154771",
             "guides_included": true,
             "zip_path": "mobile_packs/cbse_class12_chemistry_subject_bundle_mobile.zip",
             "metadata_path": "mobile_packs/cbse_class12_chemistry_subject_bundle_mobile.metadata.json",
@@ -243,14 +243,14 @@
       "versions": [
         {
           "version": "1.0.0",
-          "registered_at": "2026-07-22T16:28:59.772731",
-          "updated_at": "2026-07-22T16:28:56.644168",
+          "registered_at": "2026-07-22T19:15:17.160565",
+          "updated_at": "2026-07-22T19:15:14.004376",
           "download": {
             "zip_file": "cbse_class12_mathematics_subject_bundle_mobile.zip",
             "metadata_file": "cbse_class12_mathematics_subject_bundle_mobile.metadata.json",
-            "size_bytes": 13236464,
-            "checksum_sha256": "7b8d16e0cb08990da19967f62604a38510dee17d19a5bdbdd73c3ed2767d7bca",
-            "exported_at": "2026-07-22T16:28:59.665458",
+            "size_bytes": 13254558,
+            "checksum_sha256": "02f8297c61f176ce3f63689538358883b03fec496fca8401cf41a510834f63ca",
+            "exported_at": "2026-07-22T19:15:17.084885",
             "guides_included": true,
             "zip_path": "mobile_packs/cbse_class12_mathematics_subject_bundle_mobile.zip",
             "metadata_path": "mobile_packs/cbse_class12_mathematics_subject_bundle_mobile.metadata.json",
@@ -271,14 +271,14 @@
       "versions": [
         {
           "version": "1.0.0",
-          "registered_at": "2026-07-22T16:29:05.147746",
-          "updated_at": "2026-07-22T16:29:01.264577",
+          "registered_at": "2026-07-22T19:15:22.915029",
+          "updated_at": "2026-07-22T19:15:18.787027",
           "download": {
             "zip_file": "cbse_class12_physics_subject_bundle_mobile.zip",
             "metadata_file": "cbse_class12_physics_subject_bundle_mobile.metadata.json",
-            "size_bytes": 17874521,
-            "checksum_sha256": "0ab941437c3ac176c16929bdeb0263c7ead158f969566354ba4ff14a0371f79a",
-            "exported_at": "2026-07-22T16:29:05.048857",
+            "size_bytes": 17927719,
+            "checksum_sha256": "128e2e542f472abe6acdddff934230c5331d55220407e008fe0254f05579d8c4",
+            "exported_at": "2026-07-22T19:15:22.841489",
             "guides_included": true,
             "zip_path": "mobile_packs/cbse_class12_physics_subject_bundle_mobile.zip",
             "metadata_path": "mobile_packs/cbse_class12_physics_subject_bundle_mobile.metadata.json",

@@ -4,10 +4,10 @@
   "board": "cbse",
   "class_level": "10",
   "subject": "english",
-  "exported_at": "2026-07-22T16:28:19.319516",
+  "exported_at": "2026-07-22T19:15:12.658584",
   "zip_file": "cbse_class10_english_subject_bundle_mobile.zip",
-  "size_bytes": 14688740,
-  "checksum_sha256": "87e47cce74432ac19682a64f596849d2eb6bec3cf5c9d1665c269aec565f5191",
+  "size_bytes": 14792786,
+  "checksum_sha256": "d96bdd743f02ce33fe245d935743a60008b10a79636ca56f5f4cccfa6de44f37",
   "included_files": [
     "manifest.json",
     "docstore.json",
