@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-07-22T16:29:05.957788",
+  "generated_at": "2026-07-22T17:45:24.925514",
   "filters": {
     "board": "cbse",
     "class_level": null,
     "subject": null
   },
-  "download_base_url": null,
+  "download_base_url": "https://raw.githubusercontent.com/anil1991das/Edu_RAG_System/main",
   "artifact_path_prefix": "mobile_packs",
   "packages": [
     {
@@ -30,8 +30,8 @@
             "guides_included": true,
             "zip_path": "mobile_packs/cbse_class10_english_subject_bundle_mobile.zip",
             "metadata_path": "mobile_packs/cbse_class10_english_subject_bundle_mobile.metadata.json",
-            "zip_url": null,
-            "metadata_url": null
+            "zip_url": "https://raw.githubusercontent.com/anil1991das/Edu_RAG_System/main/mobile_packs/cbse_class10_english_subject_bundle_mobile.zip",
+            "metadata_url": "https://raw.githubusercontent.com/anil1991das/Edu_RAG_System/main/mobile_packs/cbse_class10_english_subject_bundle_mobile.metadata.json"
           }
         }
       ]
@@ -58,8 +58,8 @@
             "guides_included": true,
             "zip_path": "mobile_packs/cbse_class10_mathematics_subject_bundle_mobile.zip",
             "metadata_path": "mobile_packs/cbse_class10_mathematics_subject_bundle_mobile.metadata.json",
-            "zip_url": null,
-            "metadata_url": null
+            "zip_url": "https://raw.githubusercontent.com/anil1991das/Edu_RAG_System/main/mobile_packs/cbse_class10_mathematics_subject_bundle_mobile.zip",
+            "metadata_url": "https://raw.githubusercontent.com/anil1991das/Edu_RAG_System/main/mobile_packs/cbse_class10_mathematics_subject_bundle_mobile.metadata.json"
           }
         }
       ]
@@ -86,8 +86,8 @@
             "guides_included": true,
             "zip_path": "mobile_packs/cbse_class10_science_subject_bundle_mobile.zip",
             "metadata_path": "mobile_packs/cbse_class10_science_subject_bundle_mobile.metadata.json",
-            "zip_url": null,
-            "metadata_url": null
+            "zip_url": "https://raw.githubusercontent.com/anil1991das/Edu_RAG_System/main/mobile_packs/cbse_class10_science_subject_bundle_mobile.zip",
+            "metadata_url": "https://raw.githubusercontent.com/anil1991das/Edu_RAG_System/main/mobile_packs/cbse_class10_science_subject_bundle_mobile.metadata.json"
           }
         }
       ]
@@ -114,8 +114,8 @@
             "guides_included": true,
             "zip_path": "mobile_packs/cbse_class10_social_science_subject_bundle_mobile.zip",
             "metadata_path": "mobile_packs/cbse_class10_social_science_subject_bundle_mobile.metadata.json",
-            "zip_url": null,
-            "metadata_url": null
+            "zip_url": "https://raw.githubusercontent.com/anil1991das/Edu_RAG_System/main/mobile_packs/cbse_class10_social_science_subject_bundle_mobile.zip",
+            "metadata_url": "https://raw.githubusercontent.com/anil1991das/Edu_RAG_System/main/mobile_packs/cbse_class10_social_science_subject_bundle_mobile.metadata.json"
           }
         }
       ]
@@ -142,8 +142,8 @@
             "guides_included": true,
             "zip_path": "mobile_packs/cbse_class11_chemistry_subject_bundle_mobile.zip",
             "metadata_path": "mobile_packs/cbse_class11_chemistry_subject_bundle_mobile.metadata.json",
-            "zip_url": null,
-            "metadata_url": null
+            "zip_url": "https://raw.githubusercontent.com/anil1991das/Edu_RAG_System/main/mobile_packs/cbse_class11_chemistry_subject_bundle_mobile.zip",
+            "metadata_url": "https://raw.githubusercontent.com/anil1991das/Edu_RAG_System/main/mobile_packs/cbse_class11_chemistry_subject_bundle_mobile.metadata.json"
           }
         }
       ]
@@ -170,8 +170,8 @@
             "guides_included": true,
             "zip_path": "mobile_packs/cbse_class11_mathematics_subject_bundle_mobile.zip",
             "metadata_path": "mobile_packs/cbse_class11_mathematics_subject_bundle_mobile.metadata.json",
-            "zip_url": null,
-            "metadata_url": null
+            "zip_url": "https://raw.githubusercontent.com/anil1991das/Edu_RAG_System/main/mobile_packs/cbse_class11_mathematics_subject_bundle_mobile.zip",
+            "metadata_url": "https://raw.githubusercontent.com/anil1991das/Edu_RAG_System/main/mobile_packs/cbse_class11_mathematics_subject_bundle_mobile.metadata.json"
           }
         }
       ]
@@ -198,8 +198,8 @@
             "guides_included": true,
             "zip_path": "mobile_packs/cbse_class11_physics_subject_bundle_mobile.zip",
             "metadata_path": "mobile_packs/cbse_class11_physics_subject_bundle_mobile.metadata.json",
-            "zip_url": null,
-            "metadata_url": null
+            "zip_url": "https://raw.githubusercontent.com/anil1991das/Edu_RAG_System/main/mobile_packs/cbse_class11_physics_subject_bundle_mobile.zip",
+            "metadata_url": "https://raw.githubusercontent.com/anil1991das/Edu_RAG_System/main/mobile_packs/cbse_class11_physics_subject_bundle_mobile.metadata.json"
           }
         }
       ]
@@ -226,8 +226,8 @@
             "guides_included": true,
             "zip_path": "mobile_packs/cbse_class12_chemistry_subject_bundle_mobile.zip",
             "metadata_path": "mobile_packs/cbse_class12_chemistry_subject_bundle_mobile.metadata.json",
-            "zip_url": null,
-            "metadata_url": null
+            "zip_url": "https://raw.githubusercontent.com/anil1991das/Edu_RAG_System/main/mobile_packs/cbse_class12_chemistry_subject_bundle_mobile.zip",
+            "metadata_url": "https://raw.githubusercontent.com/anil1991das/Edu_RAG_System/main/mobile_packs/cbse_class12_chemistry_subject_bundle_mobile.metadata.json"
           }
         }
       ]
@@ -254,8 +254,8 @@
             "guides_included": true,
             "zip_path": "mobile_packs/cbse_class12_mathematics_subject_bundle_mobile.zip",
             "metadata_path": "mobile_packs/cbse_class12_mathematics_subject_bundle_mobile.metadata.json",
-            "zip_url": null,
-            "metadata_url": null
+            "zip_url": "https://raw.githubusercontent.com/anil1991das/Edu_RAG_System/main/mobile_packs/cbse_class12_mathematics_subject_bundle_mobile.zip",
+            "metadata_url": "https://raw.githubusercontent.com/anil1991das/Edu_RAG_System/main/mobile_packs/cbse_class12_mathematics_subject_bundle_mobile.metadata.json"
           }
         }
       ]
@@ -282,8 +282,8 @@
             "guides_included": true,
             "zip_path": "mobile_packs/cbse_class12_physics_subject_bundle_mobile.zip",
             "metadata_path": "mobile_packs/cbse_class12_physics_subject_bundle_mobile.metadata.json",
-            "zip_url": null,
-            "metadata_url": null
+            "zip_url": "https://raw.githubusercontent.com/anil1991das/Edu_RAG_System/main/mobile_packs/cbse_class12_physics_subject_bundle_mobile.zip",
+            "metadata_url": "https://raw.githubusercontent.com/anil1991das/Edu_RAG_System/main/mobile_packs/cbse_class12_physics_subject_bundle_mobile.metadata.json"
           }
         }
       ]
