@@ -4,10 +4,10 @@
   "board": "cbse",
   "class_level": "12",
   "subject": "mathematics",
-  "exported_at": "2026-07-22T19:15:17.084885",
+  "exported_at": "2026-07-23T05:45:17.043966",
   "zip_file": "cbse_class12_mathematics_subject_bundle_mobile.zip",
-  "size_bytes": 13254558,
-  "checksum_sha256": "02f8297c61f176ce3f63689538358883b03fec496fca8401cf41a510834f63ca",
+  "size_bytes": 13261946,
+  "checksum_sha256": "cd0e056da5aab6dffdf5b2aaf177513dcea1374ee15ddbfb896d16cc966fbdb6",
   "included_files": [
     "manifest.json",
     "docstore.json",

@@ -4,10 +4,10 @@
   "board": "cbse",
   "class_level": "10",
   "subject": "social science",
-  "exported_at": "2026-07-22T19:15:32.529462",
+  "exported_at": "2026-07-23T05:45:39.774513",
   "zip_file": "cbse_class10_social_science_subject_bundle_mobile.zip",
-  "size_bytes": 19149278,
-  "checksum_sha256": "240c899b33dd503c71e853536e0c9b9452addc3d3f583f6f4296425a1029fc9d",
+  "size_bytes": 19159982,
+  "checksum_sha256": "ae15cbbb0ff485e782b0d5dbc205ae0aa01e2897c8c25d63bbbacbc06ab9be4a",
   "included_files": [
     "manifest.json",
     "docstore.json",

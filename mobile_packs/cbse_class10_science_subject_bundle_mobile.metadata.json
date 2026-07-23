@@ -4,10 +4,10 @@
   "board": "cbse",
   "class_level": "10",
   "subject": "science",
-  "exported_at": "2026-07-22T19:15:26.476267",
+  "exported_at": "2026-07-23T05:45:30.537410",
   "zip_file": "cbse_class10_science_subject_bundle_mobile.zip",
-  "size_bytes": 10626569,
-  "checksum_sha256": "368d744a20ba4b60c62a27e3dbe5fc4f8b03e66bd559e3802d629fb156100e1e",
+  "size_bytes": 10639049,
+  "checksum_sha256": "90d85d83c252813c3e4bf90b283eb1e025a4a47393882c4dd870745b7803274b",
   "included_files": [
     "manifest.json",
     "docstore.json",

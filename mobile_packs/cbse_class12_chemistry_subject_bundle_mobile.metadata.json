@@ -4,10 +4,10 @@
   "board": "cbse",
   "class_level": "12",
   "subject": "chemistry",
-  "exported_at": "2026-07-22T19:15:08.154771",
+  "exported_at": "2026-07-23T05:45:03.416422",
   "zip_file": "cbse_class12_chemistry_subject_bundle_mobile.zip",
-  "size_bytes": 14125748,
-  "checksum_sha256": "8aa2753351a0df6bd4f00a328d4361ab75e08f88c102a72396df8a88a5604e88",
+  "size_bytes": 14138094,
+  "checksum_sha256": "4c3b6b6501ef74d36d837aeb2a391877c7fc0d25750d050813cbd0f1b8a38336",
   "included_files": [
     "manifest.json",
     "docstore.json",
